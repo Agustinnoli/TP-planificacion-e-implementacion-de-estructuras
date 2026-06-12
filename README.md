@@ -53,4 +53,4 @@ Las estructuras fueron implementadas desde cero sin utilizar PriorityQueue ni ot
 
 Trabajo práctico realizado para la materia Algoritmos y Estructuras de Datos (UBA).
 
-La consigna original puede consultarse en el pdf llamado consigna
+La consigna original puede consultarse en el pdf llamado enunciado
